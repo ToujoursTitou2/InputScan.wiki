@@ -4,6 +4,6 @@
 ```
 void clearBuffer();
 char charScan(char *input, int size); i
-nt intScan();
+int intScan();
 double doubleScan();
 ```
