@@ -5,7 +5,7 @@ Welcome to the InputScan wiki!
 
 <!--#Installation-->
 # Installation
-## This page explains how to include InputScan into your project.
+## This section explains how to include InputScan into your project.
 
 ```
 #include "inputscan.h"
@@ -14,7 +14,7 @@ Welcome to the InputScan wiki!
 
 <!--#Prototype-->
 # Requirements
-## This page contains all the function prototype of InputScan library
+## This section contains all the function prototype of InputScan library
 
 ```
 void clearBuffer();
