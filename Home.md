@@ -1,7 +1,7 @@
 Welcome to the InputScan wiki!
 
 * [Installation](#Installation)
-* [Prototype](#Prototype)
+* [Requirements](#Requirements)
 
 <!--#Installation-->
 # Installation
@@ -12,7 +12,7 @@ Welcome to the InputScan wiki!
 #include "inputscan.c"
 ```
 
-<!--#Prototype-->
+<!--#Requirements-->
 # Requirements
 ## This section contains all the function prototype of InputScan library
 
